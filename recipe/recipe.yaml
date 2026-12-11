@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.14.0"
+  version: "0.15.0"
 
 package:
   name: shinyswatch
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/shinyswatch/shinyswatch-${{ version }}.tar.gz
-  sha256: 3ca13b0c6e2eef5e7ed62a39332f86951e12b28ed47c8d5d23c0d09d0581dead
+  sha256: 8268b629bdf0af28977a5ae19a26d483e8516090ba82c1e5a767a281efa008a8
 
 build:
   number: 0
